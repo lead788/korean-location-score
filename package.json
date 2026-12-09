@@ -1,0 +1,52 @@
+{
+  "name": "korean-location-score",
+  "version": "1.0.0",
+  "description": "주소 주변의 생활시설을 분석하고 입지 종합 점수를 매기는 Node.js 라이브러리 | Analyze amenities around an address and compute an overall location score.",
+  "keywords": [
+    "korean",
+    "korea",
+    "location-score",
+    "neighborhood-analysis",
+    "site-selection",
+    "입지점수",
+    "주변시설",
+    "생활인프라",
+    "입지분석",
+    "상권분석",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/geo_site_score?utm_source=npm&utm_medium=lib&utm_campaign=korean-location-score",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-location-score.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-location-score/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
