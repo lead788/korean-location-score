@@ -1,7 +1,7 @@
 {
   "name": "korean-location-score",
-  "version": "1.0.1",
-  "description": "주소 주변의 생활시설을 분석하고 입지 종합 점수를 매기는 Node.js 라이브러리 | Analyze amenities around an address and compute an overall location score.",
+  "version": "1.0.2",
+  "description": "주소 주변의 생활시설을 분석하고 입지 종합 점수를 매기는 Node.js 라이브러리 | Analyze amenities around an address and compute an overall location score. | getSiteScore(), analyzeNeighborhood() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
